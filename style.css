@@ -1,0 +1,37 @@
+/* Global Styles */
+body {
+  background: linear-gradient(180deg, #cfe0ff, #fbe9e7);
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Logo Box */
+.logo {
+  display: inline-block;
+  padding: 20px 30px;
+  border-radius: 20px;
+  background-color: #6f42c1;
+}
+
+/* Code Box */
+.code-box {
+  background-color: #f8f9fa;
+  border: 1px solid #ddd;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+/* Footer */
+.footer-text {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.footer-text a {
+  text-decoration: none;
+}
+
+.footer-text a:hover {
+  text-decoration: underline;
+}
